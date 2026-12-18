@@ -50,9 +50,28 @@ footer{background:#102f1e;color:#dbe9df;padding:35px 0 20px}.foot-grid{display:g
 @media(max-width:620px){.paper-head{padding-right:95px}.photo-box{width:82px;height:112px}.paper-fields label{flex-basis:100%}.paper-bottom{flex-direction:column}}
 
 .paper-form a.btn{display:inline-block;text-decoration:none;text-align:center}
+
+/* Unmarried conference highlight */
+.unmarried-highlight{background:linear-gradient(120deg,#8b0000,#c62828,#8b0000);color:#fff;border-radius:18px;padding:24px;margin:28px auto;box-shadow:0 12px 30px #8b000033;text-align:center;animation:unmarriedFade 2.4s ease-in-out infinite}
+.unmarried-highlight h2{color:#fff;margin:0 0 8px;font-size:clamp(22px,3vw,32px)}
+.unmarried-highlight p{margin:6px 0 16px;color:#ffe5e5}
+.unmarried-highlight a{display:inline-block;background:#fff;color:#a40018;padding:12px 22px;border-radius:30px;font-weight:800}
+@keyframes unmarriedFade{0%,100%{opacity:1;box-shadow:0 12px 30px #8b000033}50%{opacity:.72;box-shadow:0 8px 22px #8b000055}}
+@media(prefers-reduced-motion:reduce){.unmarried-highlight{animation:none}}
+
 </style>
 </head>
 <body>
+
+<section aria-label="अविवाहित संमेलन" style="padding:28px 0 10px">
+ <div class="wrap unmarried-highlight">
+  <div style="font-size:30px">💍</div>
+  <h2>अविवाहित संमेलन • वय 20 ते 55 वर्षे</h2>
+  <p>ऑनलाइन अर्ज करण्यासाठी खालील बटणावर क्लिक करा.</p>
+  <a href="unmarried.html">ऑनलाइन अर्ज करण्यासाठी येथे क्लिक करा →</a>
+ </div>
+</section>
+
 <div class="topbar"><div class="wrap"><span id="topline">ज्येष्ठ नागरिकांचा सन्मान • सुरक्षितता • स्वावलंबन</span><span class="sponsor"><strong>RDM FOUNDATION</strong><span>मुख्य संचालक : ग. स. भरकड</span></span></div></div>
 <header><div class="wrap head">
 <a class="brand" href="#home"><div class="logo">🤝</div><div><strong id="brandName">भारतीय ज्येष्ठ नागरिक नेटवर्क</strong><small>सर्विस नेटवर्क | Senior Citizens Support Network</small></div></a>
